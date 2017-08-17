@@ -1,5 +1,7 @@
-# Vocabulary
 # Material
+Which material can be use in which situation? 
+Here a guide to help you to make the best choices and don't spend many money on overkill material.
+
 ## Welding station
 ## Soldering tip
 ## Lead solder
