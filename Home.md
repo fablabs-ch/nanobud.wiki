@@ -9,18 +9,9 @@ Presentation | 45 minutes
 Demonstration | 15 minutes
 Practice | 1 hour
 Debug | 30 minutes
- 
-# Presentation
-## Vocabulary
-## Material
-### Welding station
-### Soldering tip
-### Lead solder
-### Lead-free solder
-### Toolbox
-### Useful products
-## How to get the best welds?
-### Example good welds
-### Example bad welds
 
-
+# Themes
+* [Presentation]()
+* Demonstration
+* Practice
+* Debug
