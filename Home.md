@@ -11,7 +11,7 @@ Practice | 1 hour
 Debug | 30 minutes
 
 # Themes
-* [Presentation]()
+* [Presentation](https://github.com/fablabs-ch/nanobud/wiki/Presentation)
 * Demonstration
 * Practice
 * Debug
