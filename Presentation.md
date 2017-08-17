@@ -3,6 +3,10 @@ Which material can be use in which situation?
 Here a guide to help you to make the best choices and don't spend many money on overkill material.
 
 ## Welding station
+Choose a welding station where you can set the temperature.
+![Innapropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station_1.png)
+![Innapropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station2.png)
+
 ## Soldering tip
 ## Lead solder
 ## Lead-free solder
