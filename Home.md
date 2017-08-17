@@ -2,9 +2,10 @@ Welcome to the NanoBud wiki!
 
 Here you can find all informations about the welding workshop and the Workshop Kit for your presentation.
 
-_Whole guide is dedicate to beginners and not for industrial production._
-_A lot of technics and materials exist. Industrial production is regulate by specifications and regulations._
-_All technics below are starting point to be able to "Make something" who works in good conditions, it avoids to spend many time on debug and help on device longevity._
+Whole guide is dedicate to beginners and not for industrial production.
+A lot of technics and materials exist. Industrial production is regulate by specifications and regulations.
+All technics below are starting point to be able to "Make something" who works in good conditions.
+It avoids to spend many time on debug and help on device longevity.
 
 It doesn't avoid to be careful with material, it can burns and hurt. 
 It's not because it's easy that you don't have to consider safety.
