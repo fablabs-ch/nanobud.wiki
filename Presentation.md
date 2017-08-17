@@ -3,12 +3,20 @@ Which material can be use in which situation?
 Here a guide to help you to make the best choices and don't spend many money on overkill material.
 
 ## Welding station
-Choose a welding station where you can set the temperature.
+Choose a welding station where you can set the temperature. min 200°C max 450°C
 
-![Innapropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station_1.png)
-![Innapropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station2.png)
+![Appropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station_4.png)
+
+The following welding stations are not appropriate for small electronic components
+
+![Innappropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station_1.png)
+![Innappropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station2.png)
 
 ## Soldering tip
+- Big component needs big welding tip
+- Small component needs small tip.
+![Innappropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station2.png)
+
 ## Lead solder
 ## Lead-free solder
 ## Toolbox
@@ -16,8 +24,6 @@ Choose a welding station where you can set the temperature.
 # How to get the best welds?
 The main key is the heat. Not enough, too much, you will get bad weld or break up your components.
 The heat has to be at the right temperature depending on solder you're using.
-- Big component needs a big welding tip
-- Small component needs small tip.
 
 It has to be hot but quick. 
 If you spend too much time to heat up the components, it will also heat the components next to them and must really damage them. In most of case the copper pattern will peel away. Good luck to fix it afterwards. If you see the pattern begin to peel away:
