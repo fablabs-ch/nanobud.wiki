@@ -12,5 +12,5 @@ It avoids to waste many time on debug and it helps on device longevity.
 It doesn't avoid to be careful with material, it can burns and hurt. 
 It's not because it's easy that you don't have to consider safety.
 
-# [NanoBug Kit](https://github.com/fablabs-ch/nanobud/wiki/NanoBugKit)
-# [Workshop](https://github.com/fablabs-ch/nanobud/wiki/Workshop)
+## [NanoBug Kit](https://github.com/fablabs-ch/nanobud/wiki/NanoBugKit)
+## [Workshop](https://github.com/fablabs-ch/nanobud/wiki/Workshop)
