@@ -19,8 +19,12 @@ The following welding stations are not appropriate for small electronic componen
 ![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_tip_2.png)
 ![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_tip_3.png)
 
-## Lead solder
-## Lead-free solder
+## Solder
+There a two kind of solder. 
+
+### Lead solder
+https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/lead-free.png
+### Lead-free solder
 ## Toolbox
 ## Useful products
 # How to get the best welds?
@@ -35,10 +39,7 @@ If you spend too much time to heat up the components, it will also heat the comp
 
 Then try again.
 
-Grounded (-)pattern are also a bit harder than standard pattern to heat up. As the ground is mostly made on entire surface, if your welding station is not hot enough or too small it will take time to heat up. Choose a bigger welding tip to heat the pattern up quicker.
-
- 
-
+Grounded(-) pattern are also a bit harder than standard pattern to heat up. As the ground is mostly made on entire surface, if your welding station is not hot enough or too small it will take time to heat up. Choose a bigger welding tip to heat the pattern up quicker.
 
 ## Example good welds
 ![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/good_weld.png)
