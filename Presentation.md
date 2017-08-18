@@ -35,10 +35,11 @@ If you spend too much time to heat up the components, it will also heat the comp
 
 Then try again.
 
-Grounded (-)pattern are also a bit harder than standard pattern to heat up. As the ground is mostly made on entire surface, if your welding station is not hot enough it will take time to heat up. Choose a bigger welding tip to heat up quickly.
+Grounded (-)pattern are also a bit harder than standard pattern to heat up. As the ground is mostly made on entire surface, if your welding station is not hot enough or too small it will take time to heat up. Choose a bigger welding tip to heat the pattern up quicker.
 
  
 
 
 ## Example good welds
+
 ## Example bad welds
