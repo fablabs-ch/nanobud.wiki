@@ -15,7 +15,9 @@ The following welding stations are not appropriate for small electronic componen
 ## Soldering tip
 - Big component needs big welding tip
 - Small component needs small tip.
-![Innappropriate station](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_station2.png)
+
+![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_tip_2.png)
+![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/welding_tip_3.png)
 
 ## Lead solder
 ## Lead-free solder
