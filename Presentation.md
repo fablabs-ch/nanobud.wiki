@@ -41,5 +41,8 @@ Grounded (-)pattern are also a bit harder than standard pattern to heat up. As t
 
 
 ## Example good welds
-
+![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/good_weld.png)
+![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/good_weld2.png)
 ## Example bad welds
+![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/bad_weld.png)
+![ ](https://github.com/fablabs-ch/nanobud/blob/master/pictures/wiki/bad_weld_2.png)
