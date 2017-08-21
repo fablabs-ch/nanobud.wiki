@@ -7,7 +7,7 @@ Practice | 1 hour
 Debug | 30 minutes
 
 # Material
-* Welding station
+* Soldering station
 * Solder wire
 * Cutting plyers
 * Cleaning stuffs (Alcool, brush, etc.)
